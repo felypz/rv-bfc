@@ -1,0 +1,7 @@
+/build/
+
+*.b
+*.bf
+*.bin
+*.elf
+*.o
